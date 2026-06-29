@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="RenoCrypt — Matrix Alchemy. A research lab for AI and its security.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f3ea"/>
+      <stop offset="0.55" stop-color="#efe9da"/>
+      <stop offset="1" stop-color="#e9e2cf"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="0.5" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e7490" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0e7490" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0e7490" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0e7490" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6d28d9" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0 H0 V34" fill="none" stroke="#b9ad8e" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+    <style>
+      @keyframes pulse { 0%,100% { opacity:.4 } 50% { opacity:.8 } }
+      @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+      @keyframes scan { 0% { transform: translateY(-40px) } 100% { transform: translateY(360px) } }
+      @keyframes drift { 0%,100% { opacity:.45 } 50% { opacity:.95 } }
+      .gc { animation: pulse 6s ease-in-out infinite }
+      .gv { animation: pulse 7s ease-in-out infinite }
+      .cur { animation: blink 1.1s step-end infinite }
+      .scan { animation: scan 7s linear infinite }
+      .node { animation: drift 4s ease-in-out infinite }
+      .n2 { animation: drift 5.5s ease-in-out infinite }
+      .n3 { animation: drift 3.2s ease-in-out infinite }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+  <ellipse class="gc" cx="210" cy="90" rx="360" ry="240" fill="url(#glowCyan)"/>
+  <ellipse class="gv" cx="1010" cy="300" rx="380" ry="260" fill="url(#glowViolet)"/>
+
+  <g stroke="#a8966f" stroke-width="1" opacity="0.7">
+    <line x1="120" y1="70" x2="240" y2="130"/>
+    <line x1="240" y1="130" x2="180" y2="240"/>
+    <line x1="1080" y1="90" x2="980" y2="170"/>
+    <line x1="980" y1="170" x2="1090" y2="250"/>
+  </g>
+  <g fill="#0e7490">
+    <circle class="node" cx="120" cy="70" r="2.5"/>
+    <circle class="n2" cx="240" cy="130" r="2.5"/>
+    <circle class="n3" cx="180" cy="240" r="2.5"/>
+  </g>
+  <g fill="#6d28d9">
+    <circle class="n2" cx="1080" cy="90" r="2.5"/>
+    <circle class="n3" cx="980" cy="170" r="2.5"/>
+    <circle class="node" cx="1090" cy="250" r="2.5"/>
+  </g>
+
+  <g font-family="'DejaVu Sans Mono','JetBrains Mono',ui-monospace,monospace" font-size="14">
+    <text x="600" y="78" text-anchor="middle" fill="#8a7a52">&#8250; reno@lab ~ <tspan fill="#0e7490">init</tspan> matrix-alchemy<tspan class="cur" fill="#6d28d9">&#9608;</tspan></text>
+  </g>
+
+  <g font-family="'DejaVu Sans Mono','JetBrains Mono',ui-monospace,monospace" font-weight="700">
+    <text x="600" y="178" text-anchor="middle" font-size="78" letter-spacing="14" fill="url(#neon)">RENOCRYPT</text>
+  </g>
+  <rect x="380" y="200" width="440" height="2" fill="url(#rule)"/>
+  <text x="600" y="226" text-anchor="middle" font-family="'DejaVu Sans Mono','JetBrains Mono',ui-monospace,monospace" font-size="13.5" letter-spacing="5" fill="#5a5132">MATRIX&#160;ALCHEMY&#160;&#183;&#160;A&#160;RESEARCH&#160;LAB&#160;FOR&#160;AI&#160;&amp;&#160;ITS&#160;SECURITY</text>
+
+  <g font-family="'DejaVu Sans Mono','JetBrains Mono',ui-monospace,monospace" text-anchor="middle">
+    <g transform="translate(456,292)">
+      <polygon points="26,0 13,22.5 -13,22.5 -26,0 -13,-22.5 13,-22.5" fill="#fbf9f2" stroke="#0e7490" stroke-opacity="0.75" stroke-width="1.3"/>
+      <text y="6" font-size="18" font-weight="700" fill="#2a2310">Au</text>
+    </g>
+    <g transform="translate(528,292)">
+      <polygon points="26,0 13,22.5 -13,22.5 -26,0 -13,-22.5 13,-22.5" fill="#fbf9f2" stroke="#1d4ed8" stroke-opacity="0.7" stroke-width="1.3"/>
+      <text y="6" font-size="18" font-weight="700" fill="#2a2310">Ag</text>
+    </g>
+    <g transform="translate(600,292)">
+      <polygon points="26,0 13,22.5 -13,22.5 -26,0 -13,-22.5 13,-22.5" fill="#fbf9f2" stroke="#6d28d9" stroke-opacity="0.8" stroke-width="1.3"/>
+      <text y="6" font-size="15" font-style="italic" font-weight="700" fill="#2a2310">f(x)</text>
+    </g>
+    <g transform="translate(672,292)">
+      <polygon points="26,0 13,22.5 -13,22.5 -26,0 -13,-22.5 13,-22.5" fill="#fbf9f2" stroke="#1d4ed8" stroke-opacity="0.7" stroke-width="1.3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#2a2310">&#926;</text>
+    </g>
+    <g transform="translate(744,292)">
+      <polygon points="26,0 13,22.5 -13,22.5 -26,0 -13,-22.5 13,-22.5" fill="#fbf9f2" stroke="#0e7490" stroke-opacity="0.75" stroke-width="1.3"/>
+      <g transform="translate(0,1)">
+        <rect x="-9" y="-2" width="18" height="13" rx="2.2" fill="#2a2310"/>
+        <path d="M-5.5,-2 V-7 a5.5,5.5 0 0 1 11,0 V-2" fill="none" stroke="#2a2310" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#0e7490" opacity="0.08"/>
+  <rect width="1200" height="360" rx="16" fill="none" stroke="#c9bd9a" stroke-opacity="0.8" stroke-width="1.5"/>
+</svg>
