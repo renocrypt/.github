@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renocrypt/.github/main/profile/assets/banner-light.svg" />
-  <img alt="RenoCrypt — applied AI / ML and AI security research" src="https://raw.githubusercontent.com/renocrypt/.github/main/profile/assets/banner.svg" width="880" />
+  <img alt="RenoCrypt: applied AI / ML and AI security research" src="https://raw.githubusercontent.com/renocrypt/.github/main/profile/assets/banner.svg" width="880" />
 </picture>
 
 <br/>
@@ -16,8 +16,8 @@
 
 ---
 
-> **RenoCrypt** is an applied **AI / ML** and **AI security** research lab — LLM safety, prompt &amp; agent
-> security, and the machine-learning systems behind them. Built in public by
+> **RenoCrypt** is an applied **AI / ML** and **AI security** research lab. We work on LLM safety,
+> prompt and agent security, and the machine-learning systems behind them. Built in public by
 > **[Benji Peng, Ph.D.](https://github.com/benjipeng)**
 
 <br/>
@@ -32,14 +32,14 @@
 
 | Project | What it is |
 | :-- | :-- |
-| **[interesting-prompts](https://github.com/renocrypt/renocrypt-interesting-prompts)** | A study collection of notable **LLM system prompts** — raw material for prompt-security work |
-| **[langchain-static-app](https://github.com/renocrypt/renocrypt-futuristic-static-langchain-app)** | Client-side **LangChain** in the browser — exploring frontend-only AI |
+| **[interesting-prompts](https://github.com/renocrypt/renocrypt-interesting-prompts)** | A study collection of notable **LLM system prompts**, raw material for prompt-security work |
+| **[langchain-static-app](https://github.com/renocrypt/renocrypt-futuristic-static-langchain-app)** | Client-side **LangChain** in the browser, exploring frontend-only AI |
 | **[lumina-research](https://github.com/renocrypt/lumina-research-renocrypt)** | Scholarly metadata collector across **arXiv**, **Semantic Scholar** &amp; **OpenAlex** |
 | **[sam3d-ready](https://github.com/renocrypt/sam3d-ready)** | A Colab-friendly setup for the **Segment Anything 3D** model series |
 | **[nvidia-api-playground](https://github.com/renocrypt/nvidia-api-playground)** | Building against **NVIDIA**'s inference APIs |
 | **[renocrypt-machine-learning](https://github.com/renocrypt/renocrypt-machine-learning)** | ML experiments &amp; notebooks |
 
-<sub>More across security and applied ML — some still private. [Browse all →](https://github.com/orgs/renocrypt/repositories)</sub>
+<sub>More across security and applied ML, some still private. [Browse all →](https://github.com/orgs/renocrypt/repositories)</sub>
 
 <br/>
 
